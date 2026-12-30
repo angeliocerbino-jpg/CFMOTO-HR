@@ -1,6 +1,6 @@
 const promotionScan = {
-  "checkedOn": "2026-11-30",
-  "nextDate": "2026-12-15",
+  "checkedOn": "2026-12-30",
+  "nextDate": "2027-01-29",
   "sources": [
     {
       "brand": "Piaggio",
@@ -29,19 +29,19 @@ const promotionScan = {
     {
       "brand": "Zontes",
       "url": "https://www.mimesa.hr/zontes-cjenik.html",
-      "offers": 3,
-      "status": "ok"
+      "offers": 0,
+      "status": "failed"
     },
     {
       "brand": "CFMOTO",
       "url": "https://www.cfmoto.hr/hr/motocikli",
-      "offers": 1,
+      "offers": 0,
       "status": "ok"
     },
     {
       "brand": "Kawasaki",
       "url": "https://viktormotosport.hr/Shop/promocije-akcije/akcija-motocikli/",
-      "offers": 45,
+      "offers": 5,
       "status": "ok"
     }
   ],
@@ -53,7 +53,7 @@ const promotionScan = {
       "model": "Beverly 310",
       "title": "Beverly 310 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠及赠品",
       "discount": 400,
@@ -70,7 +70,7 @@ const promotionScan = {
       "model": "Beverly 400",
       "title": "Beverly 400 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠及赠品",
       "discount": 500,
@@ -87,7 +87,7 @@ const promotionScan = {
       "model": "Piaggio Medley 125 i Medley 200",
       "title": "Piaggio Medley 125 i Medley 200 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠",
       "discount": 300,
@@ -104,7 +104,7 @@ const promotionScan = {
       "model": "Piaggio Liberty",
       "title": "Piaggio Liberty 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠",
       "discount": 250,
@@ -121,7 +121,7 @@ const promotionScan = {
       "model": "Piaggio MP3 310",
       "title": "Piaggio MP3 310 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠",
       "discount": 500,
@@ -138,7 +138,7 @@ const promotionScan = {
       "model": "Piaggio MP3 530",
       "title": "Piaggio MP3 530 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠",
       "discount": 500,
@@ -155,7 +155,7 @@ const promotionScan = {
       "model": "Aprilia SR GT 125 / SR GT 200",
       "title": "Aprilia SR GT 125 / SR GT 200 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠",
       "discount": 1000,
@@ -172,7 +172,7 @@ const promotionScan = {
       "model": "Aprilia SR GT 400",
       "title": "Aprilia SR GT 400 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "赠品",
       "discount": null,
@@ -189,7 +189,7 @@ const promotionScan = {
       "model": "RX / SX",
       "title": "RX / SX 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠",
       "discount": 300,
@@ -206,7 +206,7 @@ const promotionScan = {
       "model": "RS 125 / Tuono 125",
       "title": "RS 125 / Tuono 125 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠",
       "discount": 800,
@@ -223,7 +223,7 @@ const promotionScan = {
       "model": "RS 457 / Tuono 457",
       "title": "RS 457 / Tuono 457 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠",
       "discount": 500,
@@ -240,7 +240,7 @@ const promotionScan = {
       "model": "RS 660 / Tuono 660",
       "title": "RS 660 / Tuono 660 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠",
       "discount": 1000,
@@ -257,7 +257,7 @@ const promotionScan = {
       "model": "Tuareg",
       "title": "Tuareg 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠",
       "discount": 1500,
@@ -274,7 +274,7 @@ const promotionScan = {
       "model": "V4",
       "title": "V4 库存活动",
       "url": "https://www.moto-mondo.hr/skuteri-i-motocikli-na-akciji/",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "type": "现金优惠",
       "discount": 1500,
@@ -291,7 +291,7 @@ const promotionScan = {
       "model": "MT-125",
       "title": "MT-125 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 5799,
       "price": 5549,
@@ -309,7 +309,7 @@ const promotionScan = {
       "model": "NMAX 125 Icon Blue",
       "title": "NMAX 125 Icon Blue 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 3889,
       "price": 3739,
@@ -327,7 +327,7 @@ const promotionScan = {
       "model": "MT-03",
       "title": "MT-03 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 6899,
       "price": 6499,
@@ -345,7 +345,7 @@ const promotionScan = {
       "model": "MT-07 Y-AMT / 35kW",
       "title": "MT-07 Y-AMT / 35kW 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 9599,
       "price": 8999,
@@ -363,7 +363,7 @@ const promotionScan = {
       "model": "MT-09",
       "title": "MT-09 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 12399,
       "price": 11699,
@@ -381,7 +381,7 @@ const promotionScan = {
       "model": "MT-09 Y-AMT 35kW",
       "title": "MT-09 Y-AMT 35kW 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 12599,
       "price": 11199,
@@ -399,7 +399,7 @@ const promotionScan = {
       "model": "MT-09 Y-AMT",
       "title": "MT-09 Y-AMT 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 12899,
       "price": 11499,
@@ -417,7 +417,7 @@ const promotionScan = {
       "model": "XMAX 300 Tech Camo",
       "title": "XMAX 300 Tech Camo 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 6999,
       "price": 6699,
@@ -435,7 +435,7 @@ const promotionScan = {
       "model": "XMAX 300 Icon Blue",
       "title": "XMAX 300 Icon Blue 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 6999,
       "price": 6499,
@@ -453,7 +453,7 @@ const promotionScan = {
       "model": "XMAX 300 TECH MAX+",
       "title": "XMAX 300 TECH MAX+ 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 8299,
       "price": 7999,
@@ -471,7 +471,7 @@ const promotionScan = {
       "model": "TRACER 7 / 35kW",
       "title": "TRACER 7 / 35kW 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 11199,
       "price": 10699,
@@ -489,7 +489,7 @@ const promotionScan = {
       "model": "TMAX 560 Icon Blue",
       "title": "TMAX 560 Icon Blue 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 14999,
       "price": 14599,
@@ -507,7 +507,7 @@ const promotionScan = {
       "model": "TRACER 7 GT / 35kW",
       "title": "TRACER 7 GT / 35kW 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 12699,
       "price": 12099,
@@ -525,7 +525,7 @@ const promotionScan = {
       "model": "TRACER 9",
       "title": "TRACER 9 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 13599,
       "price": 12999,
@@ -543,7 +543,7 @@ const promotionScan = {
       "model": "TRACER 9 Y-AMT",
       "title": "TRACER 9 Y-AMT 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 14999,
       "price": 14399,
@@ -561,7 +561,7 @@ const promotionScan = {
       "model": "TRACER 9 GT",
       "title": "TRACER 9 GT 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 17099,
       "price": 16499,
@@ -579,7 +579,7 @@ const promotionScan = {
       "model": "TRACER 9 GT Y-AMT",
       "title": "TRACER 9 GT Y-AMT 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 18399,
       "price": 17699,
@@ -597,7 +597,7 @@ const promotionScan = {
       "model": "TRACER 9 GT PLUS Y-AMT",
       "title": "TRACER 9 GT PLUS Y-AMT 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 20399,
       "price": 19499,
@@ -615,7 +615,7 @@ const promotionScan = {
       "model": "RayZR",
       "title": "RayZR 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 2999,
       "price": 2699,
@@ -633,7 +633,7 @@ const promotionScan = {
       "model": "WR125R",
       "title": "WR125R 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 4999,
       "price": 4749,
@@ -651,7 +651,7 @@ const promotionScan = {
       "model": "Ténéré 700 / 35kW",
       "title": "Ténéré 700 / 35kW 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 12299,
       "price": 11899,
@@ -669,7 +669,7 @@ const promotionScan = {
       "model": "Ténéré 700 LOW / 35kW",
       "title": "Ténéré 700 LOW / 35kW 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 12299,
       "price": 11899,
@@ -687,7 +687,7 @@ const promotionScan = {
       "model": "Tricity 300 Airbag - B kat.",
       "title": "Tricity 300 Airbag - B kat. 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 10799,
       "price": 10349,
@@ -705,7 +705,7 @@ const promotionScan = {
       "model": "Ténéré 700 Rally",
       "title": "Ténéré 700 Rally 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 13499,
       "price": 12999,
@@ -723,7 +723,7 @@ const promotionScan = {
       "model": "XSR125",
       "title": "XSR125 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 5349,
       "price": 4949,
@@ -741,7 +741,7 @@ const promotionScan = {
       "model": "XSR125 Legacy",
       "title": "XSR125 Legacy 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 5649,
       "price": 5199,
@@ -759,7 +759,7 @@ const promotionScan = {
       "model": "XSR900",
       "title": "XSR900 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 13299,
       "price": 12699,
@@ -777,7 +777,7 @@ const promotionScan = {
       "model": "XSR900 GP",
       "title": "XSR900 GP 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 15099,
       "price": 14499,
@@ -795,7 +795,7 @@ const promotionScan = {
       "model": "R125 70th Anniversary",
       "title": "R125 70th Anniversary 秋季促销",
       "url": "https://yamaha-centar.hr/?page_id=10984",
-      "checkedOn": "2026-11-30",
+      "checkedOn": "2026-12-30",
       "scope": "当地经销商库存",
       "original": 6299,
       "price": 6049,
@@ -805,6 +805,86 @@ const promotionScan = {
       "summary": "活动适用期内或售完即止。适用款赠 3+2 年质保，标记 Jet Kaciga 的踏板赠送头盔。",
       "remoteImage": "https://yamaha-centar.hr/wp-content/uploads/2026/09/Yamaha-jesenska-akcija-1024x577.png",
       "imageCaption": "活动海报"
+    },
+    {
+      "brand": "Kawasaki",
+      "publisher": "Viktor Motosport",
+      "dealer": true,
+      "model": "Kawasaki Vulcan S SE Sport",
+      "title": "Kawasaki Vulcan S SE Sport 经销商促销",
+      "url": "https://viktormotosport.hr/shop/motocikli/kawasaki/kawasaki-cruiser/kawasaki-vulcan-s-se-sport/",
+      "checkedOn": "2026-12-30",
+      "scope": "当地经销商库存",
+      "original": 10850.0,
+      "price": 10550.0,
+      "type": "现金优惠",
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/12/23MY_Vulcan_S_Performance_GY1_Rear-500x500.webp",
+      "imageCaption": "经销商车型图"
+    },
+    {
+      "brand": "Kawasaki",
+      "publisher": "Viktor Motosport",
+      "dealer": true,
+      "model": "Kawasaki Vulcan S SE Tourer",
+      "title": "Kawasaki Vulcan S SE Tourer 经销商促销",
+      "url": "https://viktormotosport.hr/shop/motocikli/kawasaki/kawasaki-cruiser/kawasaki-vulcan-s-se-tourer/",
+      "checkedOn": "2026-12-30",
+      "scope": "当地经销商库存",
+      "original": 11590.0,
+      "price": 11190.0,
+      "type": "现金优惠",
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/12/kawasaki-vulcan-s-650-2022-se-tourer-2-500x500.webp",
+      "imageCaption": "经销商车型图"
+    },
+    {
+      "brand": "Kawasaki",
+      "publisher": "Viktor Motosport",
+      "dealer": true,
+      "model": "Kawasaki Versys 1100 GT",
+      "title": "Kawasaki Versys 1100 GT 经销商促销",
+      "url": "https://viktormotosport.hr/shop/motocikli/kawasaki/kawasaki-adventure/kawasaki-versys-1100-gt/",
+      "checkedOn": "2026-12-30",
+      "scope": "当地经销商库存",
+      "original": 17690.0,
+      "price": 17190.0,
+      "type": "现金优惠",
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/12/kawasaki-Versys-1100-grand-tourer-grey-2-1-500x500.webp",
+      "imageCaption": "经销商车型图"
+    },
+    {
+      "brand": "Kawasaki",
+      "publisher": "Viktor Motosport",
+      "dealer": true,
+      "model": "Kawasaki Versys 1100 S GT",
+      "title": "Kawasaki Versys 1100 S GT 经销商促销",
+      "url": "https://viktormotosport.hr/shop/motocikli/kawasaki/kawasaki-adventure/kawasaki-versys-1100-s-gt/",
+      "checkedOn": "2026-12-30",
+      "scope": "当地经销商库存",
+      "original": 19590.0,
+      "price": 18990.0,
+      "type": "现金优惠",
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/12/kawasaki-Versys-1100-grand-tourer-grey-2-1-500x500.webp",
+      "imageCaption": "经销商车型图"
+    },
+    {
+      "brand": "Kawasaki",
+      "publisher": "Viktor Motosport",
+      "dealer": true,
+      "model": "Kawasaki Versys 1100 SE GT",
+      "title": "Kawasaki Versys 1100 SE GT 经销商促销",
+      "url": "https://viktormotosport.hr/shop/motocikli/kawasaki/kawasaki-adventure/kawasaki-versys-1100-se-gt/",
+      "checkedOn": "2026-12-30",
+      "scope": "当地经销商库存",
+      "original": 20990.0,
+      "price": 20490.0,
+      "type": "现金优惠",
+      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
+      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/12/Kawasaki-Versys-1100-SE-Grand-Tourer-blue-1-500x500.webp",
+      "imageCaption": "经销商车型图"
     },
     {
       "brand": "Zontes",
@@ -820,7 +900,8 @@ const promotionScan = {
       "price": 5199.0,
       "originalText": "Popust 400,00 € + gratis nosač i kofer SH39 (vrijednost 200 €)",
       "end": "2026-12-31",
-      "summary": "现金付款报价，含当地税费，活动可提前撤回。"
+      "summary": "现金付款报价，含当地税费，活动可提前撤回。",
+      "stale": true
     },
     {
       "brand": "Zontes",
@@ -836,7 +917,8 @@ const promotionScan = {
       "price": 3399.0,
       "originalText": "Popust 500,00 €",
       "end": "2026-12-31",
-      "summary": "现金付款报价，含当地税费，活动可提前撤回。"
+      "summary": "现金付款报价，含当地税费，活动可提前撤回。",
+      "stale": true
     },
     {
       "brand": "Zontes",
@@ -852,7 +934,8 @@ const promotionScan = {
       "price": 4998.0,
       "originalText": "Popust 700,00 €",
       "end": "2026-12-31",
-      "summary": "现金付款报价，含当地税费，活动可提前撤回。"
+      "summary": "现金付款报价，含当地税费，活动可提前撤回。",
+      "stale": true
     },
     {
       "brand": "CFMOTO",
@@ -869,7 +952,8 @@ const promotionScan = {
       "end": "2026-12-25",
       "summary": "克罗地亚官网公示欧元价（含 PDV），库存及成交条件以当地报价为准。",
       "remoteImage": "https://www.cfmoto.hr/storage/transformed_images/product/271746/450-mt-romaniacs-jpg-piwie-1787918053_354x354.webp",
-      "imageCaption": "官网车型图"
+      "imageCaption": "官网车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -885,7 +969,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/kawasaki-z125-a1-green-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -901,7 +986,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2025/11/kwasaki-kle-500-GREY-STD-2026-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -917,7 +1003,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/Kawasali-Eliminator-500-my24-black-2-500x375.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -933,7 +1020,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2025/11/kwasaki-kle-500-SE-GREEN-2026-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -949,7 +1037,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/Kawasaki-ninja-500-se-2027-grey-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -965,7 +1054,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/10/Kawasaki-KLE-500SE-Smartride-white-2-600x600-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -981,7 +1071,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/11/Kawasaki-W230-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -997,7 +1088,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/11/Kawasaki-Meguro-S1-230-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1013,7 +1105,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/Kawasaki-Z500-GREEN-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1029,7 +1122,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/Kawasaki-Z500-SE-grey-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1045,7 +1139,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/KAWASAKI-Z7-Hybrid-SE-2-500x375.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1061,7 +1156,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/01/Kawasaki-Z650S-black-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1077,7 +1173,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/02/Kawasaki-Z650RS-BLACK-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1093,7 +1190,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2025/02/Kawasaki-Z900-black-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1109,7 +1207,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/11/kawasaki-w800-2023-blue-3-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1125,7 +1224,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2021/09/kawasaki-z900se-black-green-2025-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1141,7 +1241,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2018/12/kawasaki-z900RS-purple-2025-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1157,7 +1258,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/01/22MY_Z900RS-SE_BK3_Details-2-500x381.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1173,7 +1275,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/10/Kawasaki-ZH2-black-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1189,7 +1292,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/10/Kawasaki-ZH2-se-black-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1205,7 +1309,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/Kawasali-Eliminator-500-my24-grey-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1221,7 +1326,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2017/11/kawasaki-vulcan-s-650-black-3-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1237,39 +1343,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2017/08/Kawasaki-vulcan-s-650-grey-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
-    },
-    {
-      "brand": "Kawasaki",
-      "publisher": "Viktor Motosport",
-      "dealer": true,
-      "model": "Kawasaki Vulcan S SE Sport",
-      "title": "Kawasaki Vulcan S SE Sport 经销商促销",
-      "url": "https://viktormotosport.hr/shop/motocikli/kawasaki/kawasaki-cruiser/kawasaki-vulcan-s-se-sport/",
-      "checkedOn": "2026-11-30",
-      "scope": "当地经销商库存",
-      "original": 10850.0,
-      "price": 10550.0,
-      "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
-      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2021/02/23MY_Vulcan_S_Performance_GY1_Rear-500x500.jpg",
-      "imageCaption": "经销商车型图"
-    },
-    {
-      "brand": "Kawasaki",
-      "publisher": "Viktor Motosport",
-      "dealer": true,
-      "model": "Kawasaki Vulcan S SE Tourer",
-      "title": "Kawasaki Vulcan S SE Tourer 经销商促销",
-      "url": "https://viktormotosport.hr/shop/motocikli/kawasaki/kawasaki-cruiser/kawasaki-vulcan-s-se-tourer/",
-      "checkedOn": "2026-11-30",
-      "scope": "当地经销商库存",
-      "original": 11590.0,
-      "price": 11190.0,
-      "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
-      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2021/02/kawasaki-vulcan-s-650-2022-se-tourer-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1285,7 +1360,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/11/kawasaki-kle-650-2027-white-2-600x600-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1301,7 +1377,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/kawasaki-Versys-1100-grey-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1317,23 +1394,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/kawasaki-Versys-1100-grey-3-500x500.jpg",
-      "imageCaption": "经销商车型图"
-    },
-    {
-      "brand": "Kawasaki",
-      "publisher": "Viktor Motosport",
-      "dealer": true,
-      "model": "Kawasaki Versys 1100 GT",
-      "title": "Kawasaki Versys 1100 GT 经销商促销",
-      "url": "https://viktormotosport.hr/shop/motocikli/kawasaki/kawasaki-adventure/kawasaki-versys-1100-gt/",
-      "checkedOn": "2026-11-30",
-      "scope": "当地经销商库存",
-      "original": 17690.0,
-      "price": 17190.0,
-      "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
-      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/kawasaki-Versys-1100-grand-tourer-grey-2-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1349,39 +1411,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/01/kawasaki-Versys-1100-SE-blue-1-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
-    },
-    {
-      "brand": "Kawasaki",
-      "publisher": "Viktor Motosport",
-      "dealer": true,
-      "model": "Kawasaki Versys 1100 S GT",
-      "title": "Kawasaki Versys 1100 S GT 经销商促销",
-      "url": "https://viktormotosport.hr/shop/motocikli/kawasaki/kawasaki-adventure/kawasaki-versys-1100-s-gt/",
-      "checkedOn": "2026-11-30",
-      "scope": "当地经销商库存",
-      "original": 19590.0,
-      "price": 18990.0,
-      "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
-      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/kawasaki-Versys-1100-grand-tourer-grey-2-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
-    },
-    {
-      "brand": "Kawasaki",
-      "publisher": "Viktor Motosport",
-      "dealer": true,
-      "model": "Kawasaki Versys 1100 SE GT",
-      "title": "Kawasaki Versys 1100 SE GT 经销商促销",
-      "url": "https://viktormotosport.hr/shop/motocikli/kawasaki/kawasaki-adventure/kawasaki-versys-1100-se-gt/",
-      "checkedOn": "2026-11-30",
-      "scope": "当地经销商库存",
-      "original": 20990.0,
-      "price": 20490.0,
-      "type": "现金优惠",
-      "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
-      "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/01/Kawasaki-Versys-1100-SE-Grand-Tourer-blue-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1397,7 +1428,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2018/09/kawasaki-ninja-125-a1-black-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1413,7 +1445,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2025/11/Kawasaki-Ninja-125-SE-grey-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1429,7 +1462,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2022/11/Kawasaki-ninja-500-black-3-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1445,7 +1479,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2018/09/Kawasaki-ninja-650-2027-new-black-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1461,7 +1496,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/10/Kawasaki-ninja-650-se-2027-new-grey-3-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1477,7 +1513,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/kawasaki-ninja-zx4r-black-3-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1493,7 +1530,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/kawasaki-ninja-zx4rr-grey-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1509,7 +1547,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2024/01/kawasaki-ninja-zx6r-grey-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1525,7 +1564,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2019/10/Kawasaki-ninja-zx-10r-green-1-1-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1541,7 +1581,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2017/11/Kawasaki-ninja-zx-10RR-green-3-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1557,7 +1598,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/10/kawasaki-ninja-h2-2027-grey-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1573,7 +1615,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2026/10/kawasaki-ninja-h2-2027-carbon-2-500x500.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Kawasaki",
@@ -1589,7 +1632,8 @@ const promotionScan = {
       "type": "现金优惠",
       "summary": "优惠适用于门店指定库存及付款方式，具体条件见原文。",
       "remoteImage": "https://viktormotosport.hr/wp-content/uploads/2016/12/ninja-h2r-2017-kawasaki-najbolje-cijene-500x375.jpg",
-      "imageCaption": "经销商车型图"
+      "imageCaption": "经销商车型图",
+      "archived": true
     },
     {
       "brand": "Honda",
@@ -1648,7 +1692,8 @@ const promotionScan = {
       "fromPrice": true,
       "end": "2026-11-30",
       "manual": true,
-      "summary": "品牌官网 Black-Ride Day 活动，价格及适用版本见原文。"
+      "summary": "品牌官网 Black-Ride Day 活动，价格及适用版本见原文。",
+      "archived": true
     },
     {
       "brand": "Piaggio",
@@ -1665,7 +1710,8 @@ const promotionScan = {
       "fromPrice": true,
       "end": "2026-11-30",
       "manual": true,
-      "summary": "品牌官网 Black-Ride Day 活动，价格及适用版本见原文。"
+      "summary": "品牌官网 Black-Ride Day 活动，价格及适用版本见原文。",
+      "archived": true
     },
     {
       "brand": "Piaggio",
@@ -1682,7 +1728,8 @@ const promotionScan = {
       "fromPrice": false,
       "end": "2026-11-30",
       "manual": true,
-      "summary": "品牌官网 Black-Ride Day 活动，价格及适用版本见原文。"
+      "summary": "品牌官网 Black-Ride Day 活动，价格及适用版本见原文。",
+      "archived": true
     },
     {
       "brand": "Piaggio",
@@ -1699,7 +1746,8 @@ const promotionScan = {
       "fromPrice": false,
       "end": "2026-11-30",
       "manual": true,
-      "summary": "品牌官网 Black-Ride Day 活动，价格及适用版本见原文。"
+      "summary": "品牌官网 Black-Ride Day 活动，价格及适用版本见原文。",
+      "archived": true
     },
     {
       "brand": "Piaggio",
@@ -1716,7 +1764,8 @@ const promotionScan = {
       "fromPrice": false,
       "end": "2026-11-30",
       "manual": true,
-      "summary": "品牌官网 Black-Ride Day 活动，价格及适用版本见原文。"
+      "summary": "品牌官网 Black-Ride Day 活动，价格及适用版本见原文。",
+      "archived": true
     },
     {
       "brand": "Piaggio",
@@ -1738,6 +1787,11 @@ const promotionScan = {
       "date": "2026-11-30",
       "offers": 101,
       "sources": 6
+    },
+    {
+      "date": "2026-12-30",
+      "offers": 55,
+      "sources": 5
     }
   ]
 };
